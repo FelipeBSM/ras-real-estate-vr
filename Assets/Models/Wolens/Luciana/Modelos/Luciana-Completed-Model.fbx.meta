@@ -1,0 +1,2046 @@
+fileFormatVersion: 2
+guid: 8209ead2964391d438db5c6f6da1a377
+ModelImporter:
+  serializedVersion: 21300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ALMOFADA_QC_3
+    second: {fileID: 2100000, guid: 1ee7243a3ca596644bf095e288f9af89, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ALMOFADA_QC_4
+    second: {fileID: 2100000, guid: 2f8f461e1cd789e4eb8ef9fc28f6efe6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AbajurSala
+    second: {fileID: 2100000, guid: afa7fab984829de42b98253caf595568, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Almofada
+    second: {fileID: 2100000, guid: 665b70a40d8359e4f988a77976031bed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AlmofadaAcentoSofa
+    second: {fileID: 2100000, guid: ae8e534c3d7f8ae4f9d2d3630e31554d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AlmofadaCentral
+    second: {fileID: 2100000, guid: 51f6bbc781c45cb43a7ad4ca12e88fad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AlmofadaLado
+    second: {fileID: 2100000, guid: 53d11b499ef9b34498e2750bf69ea9cf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AlmofadaLonga
+    second: {fileID: 2100000, guid: 55c5563bf0ce547448437001dcff6e21, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AlmofadasFora
+    second: {fileID: 2100000, guid: b3b80234ad87cc443b39840cf929a030, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AlmofadasSoltasSofa
+    second: {fileID: 2100000, guid: 4c936437000855a4eab20d041bdd4d12, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Almofadas_Juntas
+    second: {fileID: 2100000, guid: a89c104d0b0ff7345a26aacaa29153d0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Amarelo
+    second: {fileID: 2100000, guid: c462741434a959241bb6d69647f3f70e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Amarelo1
+    second: {fileID: 2100000, guid: 46a28783bbc72b84a8246eea24ae374b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Apple_td3nedtla
+    second: {fileID: 2100000, guid: 62a90fcfe37abcf4e94485ec2968bef9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Areca_Palm_shFjC
+    second: {fileID: 2100000, guid: 2ddee403c7f48ec409412470268b1073, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AstesMetalArmarioCasal
+    second: {fileID: 2100000, guid: 1a8a627e77954754a908c8a99a20fd03, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Azul
+    second: {fileID: 2100000, guid: ea9f61a863686784b836f30adb4e46a5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Azul1
+    second: {fileID: 2100000, guid: 63a0c8b10c3e97f478975d56718c64f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BancadaBaixoQA
+    second: {fileID: 2100000, guid: e6719ac63ccada54c92badccfb67796a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BancadaMarmore
+    second: {fileID: 2100000, guid: 23461d3af43ca6a44bc2e5a323c3b31b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BancadaMarmore.003
+    second: {fileID: 2100000, guid: f3a8a7964b4f95046b3079f96f54499e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BancadaQCasal
+    second: {fileID: 2100000, guid: 279c97c33cb88524ca2ed8550abec5e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BancadaQDom
+    second: {fileID: 2100000, guid: 89e88d54c2f5b6241b3c4758c079d11a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Banheira
+    second: {fileID: 2100000, guid: c55f85b90ce5ef644b44bb6ab18dfe9e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bed.002
+    second: {fileID: 2100000, guid: e12bb69c90c25404193653baf050aa3c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Beech_Fern_vmkpdbeia
+    second: {fileID: 2100000, guid: cc6801847d518eb4ba30cfaa8d98f0c6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BideCamaQCasal1
+    second: {fileID: 2100000, guid: 9503eae7c41bd6447bb8142acc1e3b33, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Black
+    second: {fileID: 2100000, guid: fd8b315ff90306b4eb1c88e7dd7317a0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BlackBorderSofa
+    second: {fileID: 2100000, guid: 64c80e99f19f95840bd93c24e6deaa39, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BlackDetails
+    second: {fileID: 2100000, guid: a5767d5f2eedf04448234daf492d02c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Blue_Cloth_scklh0p0.001
+    second: {fileID: 2100000, guid: 7ed70a8992db1764096313350b8e157f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BocaCaixaGrandeQC
+    second: {fileID: 2100000, guid: b580cda7d359be44799e556a22162305, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book Cover_Grey Blue.002
+    second: {fileID: 2100000, guid: 7aa5f1e4986261b4db13e117a7b2a60d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book Cover_Grey Blue.003
+    second: {fileID: 2100000, guid: a6eeb3e224573a247aeb67cdfbac3125, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book Cover_Grey.002
+    second: {fileID: 2100000, guid: e7d565c3627244e4c819810fd8d0e0de, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book Cover_Old Green.002
+    second: {fileID: 2100000, guid: 24103fae09c1fb64e8da82bb83c06be9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book Cover_Old Green.004
+    second: {fileID: 2100000, guid: 3fb5f2d997b874e4ba643943422fd162, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book Cover_Old Green.008
+    second: {fileID: 2100000, guid: e5b88fac802dc8547ac0d8c6e0f13c4d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book Cover_Red Spine.002
+    second: {fileID: 2100000, guid: bfe9da4a31914cf4c9e529a8cdaa1f81, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book Cover_Red Spine.005
+    second: {fileID: 2100000, guid: 3279450b29bc22a4a818ddd7eadaadbb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book Cover_Red Spine.008
+    second: {fileID: 2100000, guid: 6ceaf53feb5e94b4a9300f7dbcd9314f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BordaQuadroQA
+    second: {fileID: 2100000, guid: 56e01319f2d35f845b6b2e86c33514df, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BordaQuadroQA.001
+    second: {fileID: 2100000, guid: 4d664f69697e97a4ea15498031eeef03, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BordaSpeaker
+    second: {fileID: 2100000, guid: ab944d0ca2b072e47a45feaa2f78ff76, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BordaTVQC
+    second: {fileID: 2100000, guid: 85ed5c3354ee99e428100aa8379a22b5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BordasFrontaisMesaBuffet.001
+    second: {fileID: 2100000, guid: 10ad53ecdf1a201498adb8172b5e0ee4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Borrachas
+    second: {fileID: 2100000, guid: ed391142e7db5e245870e7f9ea1eb36f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BotoesLavar
+    second: {fileID: 2100000, guid: 24240d20a34d4ab4e80fad6bc289b30a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BotoesLavar.001
+    second: {fileID: 2100000, guid: c40eaa335671f5745aa1515852c7c1a2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Branco
+    second: {fileID: 2100000, guid: 2bc67c9fd90a6484284ead9f5296b972, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Branco1
+    second: {fileID: 2100000, guid: e56cb233f11fdc945b774aa2d3fc9261, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BrancoLiso
+    second: {fileID: 2100000, guid: 6703a2a873a63a6489c4096f6b80ba9d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CORPO_SOFA_QC2
+    second: {fileID: 2100000, guid: 210ea9adf597c1a46a46ca330fece476, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: COSTURA_SOFA_QC1
+    second: {fileID: 2100000, guid: fa02fa471a6736a488a69accecd88905, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: C__BOOK
+    second: {fileID: 2100000, guid: 827335c6ed7f43347b4b1b6443751038, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CabeceiraCrianca
+    second: {fileID: 2100000, guid: 88494432eba966f48b87145099cf5e3b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CabideQCasal
+    second: {fileID: 2100000, guid: 2a2a6020aae40264da0d3e81919cb5a2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CadeiraArchibald
+    second: {fileID: 2100000, guid: 1c21761e542565b418820d248fee52d4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CadeiraCozinha4
+    second: {fileID: 2100000, guid: 5ae555842a7bbef459907c2fb7fbd07c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CadeiraCozinha4.001
+    second: {fileID: 2100000, guid: 84ab6e41d863d5e40943b32f2309a717, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CadeiraCozinha4.002
+    second: {fileID: 2100000, guid: 116a7890bc6efc847af9de1b3756af48, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CadeiraCozinha4.003
+    second: {fileID: 2100000, guid: c39e9444d41407b4b825512fbb6a787e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CadeiraMesinhaQC
+    second: {fileID: 2100000, guid: 0dbf3c0cb0bcc6d438b4bfc6b8580f3c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CadeiraMesinhaQC.001
+    second: {fileID: 2100000, guid: a82936878bc86f74eb64fff74eaa89b7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CadeiraMesinhaQC.002
+    second: {fileID: 2100000, guid: 2ad279b899f1ea446a844df25b9e3ba5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CadeiraMesinhaQC.003
+    second: {fileID: 2100000, guid: 19a6689a0bf91ca46b5fa896b19aa407, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CafeteiraMaterial
+    second: {fileID: 2100000, guid: 64023c472300a0544bb9907a1a1eed3e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CaixaPequenaBaixoQC
+    second: {fileID: 2100000, guid: 663ac0e7b0086e0489c048af61d8c447, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CaixaPequenaTampa
+    second: {fileID: 2100000, guid: 173c34b84f95a554b930b0d738121adc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Camera
+    second: {fileID: 2100000, guid: 33f3834202a647548840dfc6906ba74a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Camera1
+    second: {fileID: 2100000, guid: e5c61ac5b59e5b7448d8ff10c1de8a5a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CestaExterior
+    second: {fileID: 2100000, guid: 50e86129632f1b74db2ee905da4ed8bb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CestaInterior
+    second: {fileID: 2100000, guid: d05d347eb1d7b2f41b99a36eeb7b2c63, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Clock2
+    second: {fileID: 2100000, guid: 5efd980276b9fa2499994118b540c695, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CookTop.001
+    second: {fileID: 2100000, guid: 97efca37688066d42b40aab79911bc82, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CorFio
+    second: {fileID: 2100000, guid: 08f6eba74a35c22438aa5b67514f318e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CorpoArmarioCasal
+    second: {fileID: 2100000, guid: cc74fa5cb5107af418141cb4f5eb2a60, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CorpoCaixasMediasQC
+    second: {fileID: 2100000, guid: 5d530e4b1cc9fcf4b9d39d85d9d6f6f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CorpoTVQC
+    second: {fileID: 2100000, guid: 4bf2778e57085c447b798f93eab09fb7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CortinasQC
+    second: {fileID: 2100000, guid: 3f13497e6575e5043ad10ffe19ce9f32, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CouroESC.001
+    second: {fileID: 2100000, guid: 7efb5bab2aacb92418e7aaa6c3eb408a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cromado_1
+    second: {fileID: 2100000, guid: c63a9fef03688e343802de1046909d7f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cup
+    second: {fileID: 2100000, guid: 83bca55435e07c8429f1139e32b2a419, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DarkGrey
+    second: {fileID: 2100000, guid: 5506e13e1f13cb348b7b26ea7567b4f7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DecoracaoMesCentroArgola
+    second: {fileID: 2100000, guid: 3e607e79b697e0b4485b89046ad686b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Default OBJ
+    second: {fileID: 2100000, guid: 63e456402ec9dba40813af36a3dc0418, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Default OBJ.001
+    second: {fileID: 2100000, guid: 267281c9069911547b82214c4a3206af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DefaultMaterial
+    second: {fileID: 2100000, guid: f018998b1c7e6e0428a6a6c76ac40e35, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DesenhoQuadroGizQC
+    second: {fileID: 2100000, guid: c3647e1e35e6a5747abd080c1dca4f84, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DetalheEscuroQCamaCasal
+    second: {fileID: 2100000, guid: 582aae7c04e180e4e9bd276cfab3f4ab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EVERESTBOOK
+    second: {fileID: 2100000, guid: 7d33f4984ed656d409d419d2202c462b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EVERESTBOOK.001
+    second: {fileID: 2100000, guid: 6541fdb88a0044e45a8bd551be75fd0e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EVERESTBOOK.002
+    second: {fileID: 2100000, guid: daca91aeaa983ac4bae3d890a5dbeeaa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EdredomQCasal
+    second: {fileID: 2100000, guid: ac6b1134edfab71429d2066701362087, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Emission
+    second: {fileID: 2100000, guid: 265511a1513945f4596d0a8e05ab2811, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EmissiveBedLight
+    second: {fileID: 2100000, guid: 306d72f195b3a0943a5b8be7343d4774, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EmissiveBedLightQCasal
+    second: {fileID: 2100000, guid: 25b963eef52d5154da8f366d3663adc7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EmissiveClosetLight.001
+    second: {fileID: 2100000, guid: f00441228adfd7d45882fefdfeb8ee42, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EmissiveWhite
+    second: {fileID: 2100000, guid: 294e7512fe90e3e448a024bd18b7edd8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EsculturaSala
+    second: {fileID: 2100000, guid: 49147b1501805004fb06dc00957696ed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EspelhoBanheiro
+    second: {fileID: 2100000, guid: ec24b179adae28948876f5922eb4d144, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EspelhoBanheiro.003
+    second: {fileID: 2100000, guid: a416515aa4ff70842a995640865f3f56, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EspelhoBanheiro.006
+    second: {fileID: 2100000, guid: fad27462ad7c14d49b8dae5afcd48351, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EspelhoHall
+    second: {fileID: 2100000, guid: 2e7f66ea01fa1a84a9eb63852c4939a0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EspelhoHall.001
+    second: {fileID: 2100000, guid: 3fe859727d7b07a429306ee0acaa134f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EstanteQA
+    second: {fileID: 2100000, guid: a504c9739a633b847ad449de297c3f3a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Faqueiro
+    second: {fileID: 2100000, guid: c1d4d8b6ad5c74c43bf1a6f97d0bef25, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Ferro_nero
+    second: {fileID: 2100000, guid: b02d68363253fb74bb561d0765fa59fa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Folhas
+    second: {fileID: 2100000, guid: dfab41e96212cfc4d98ac69f81df60b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Folhas.003
+    second: {fileID: 2100000, guid: 64cbd24f4f380c24fa131e05e9252468, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Folhas.006
+    second: {fileID: 2100000, guid: cc7ae5a4b803eb94a97b1a4bfaff0a8d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FrameSacada
+    second: {fileID: 2100000, guid: fac3404ebf259544a8d8901280303152, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Frigideira
+    second: {fileID: 2100000, guid: b03121d1bb3dde24d9aee5d90e6ad679, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Furniture_Fabric_sjfvcgnc.001
+    second: {fileID: 2100000, guid: ebf61327ab629034bae108fa9b1f28b5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Furniture_Fabric_sjfvdh0c
+    second: {fileID: 2100000, guid: 8175e4b3323aa0f44a0a4cafc7302b2a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Furniture_Fabric_sjfvdh0c.001
+    second: {fileID: 2100000, guid: 0387d30ce2e7d94488221cae76aad9ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Gancho Toalha Pendurada
+    second: {fileID: 2100000, guid: 7670f809d2b1d794da231cc53372da74, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GeladeiraMat
+    second: {fileID: 2100000, guid: 5cc742254c3ee7848b4be47886d96566, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GlassArmarioCasal
+    second: {fileID: 2100000, guid: fa0e5dcb1c6bc50408bb8092e7b8d82c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Glasses
+    second: {fileID: 2100000, guid: 9f23fa66810b4f84aafe4653755659ec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Gomma_MAT
+    second: {fileID: 2100000, guid: bf6eeefb9e79a2349ad39250e05f2f10, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GuitarraCorpo
+    second: {fileID: 2100000, guid: 182df8923f57d664e80d5d2424a9202f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hole
+    second: {fileID: 2100000, guid: 2916dbe5580ffb6409d7f7976a1fffc9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hole.003
+    second: {fileID: 2100000, guid: f707c57e6cec7304f93048610042cb5c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hole.006
+    second: {fileID: 2100000, guid: b78e48b772859b14bb16d0d965548fea, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Inox
+    second: {fileID: 2100000, guid: 2b0ac6d6c6721a249bc5a9ad9d077362, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JanelasLuciana
+    second: {fileID: 2100000, guid: 164ed3fdfbe33954a9b25dfe0916a96b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: KeysBottom
+    second: {fileID: 2100000, guid: aa33b01b8939c574891beda27d921f94, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: KeysMain
+    second: {fileID: 2100000, guid: 1c31e8c11c182fc4696cd2eced62b149, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LACA_PRETO
+    second: {fileID: 2100000, guid: ca5a16dba9ef8fb46937c95539459bea, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LampadaLustreCoz
+    second: {fileID: 2100000, guid: 5d70be85ce955b440a53287d98d095bd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lampe.001
+    second: {fileID: 2100000, guid: 565b04605d90b5b41b9afe9c8a95331f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "La\xE7osdeUmaVidabook"
+    second: {fileID: 2100000, guid: 95c006ef44d37e94abf53bd3b7f2856c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "La\xE7osdeUmaVidabook.001"
+    second: {fileID: 2100000, guid: 4e1679ca70afac24bb453e3a3a40e12b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LetteringMaterial
+    second: {fileID: 2100000, guid: afac67324eaf2d546b04e0d0bbeba1ba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Light
+    second: {fileID: 2100000, guid: ec24d75cc1f5e154aafb04709b1ad560, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LivroAntigoVerde
+    second: {fileID: 2100000, guid: 5343e2cd6b581ca4f917eafe899f8043, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LivroAntigoVerde.001
+    second: {fileID: 2100000, guid: 609e612354f297c42921d909ae07def5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LivroAntigoVermleho
+    second: {fileID: 2100000, guid: 1e364b3fe5d8415438969835278c4019, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LivroVerdeDiferente
+    second: {fileID: 2100000, guid: 125dfbdcba2114c469273a46b73ef8ec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Livros.001
+    second: {fileID: 2100000, guid: 9ef04f7a59b228840ae8633b09d2a192, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Livros.006
+    second: {fileID: 2100000, guid: 845120a076ccbf04c9984aed4f570c06, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Livros.007
+    second: {fileID: 2100000, guid: fbce95544354e8240b0c57a7025000dc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Livros.011
+    second: {fileID: 2100000, guid: e770b3afdcddea44aa1618533a984bf5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LivrosCriancaUnidos
+    second: {fileID: 2100000, guid: 362b13b2b8dc60b43b2d73b2dc995ad3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lixeira
+    second: {fileID: 2100000, guid: 45be17325b563aa43a573554cf57fb7f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lixeira.001
+    second: {fileID: 2100000, guid: e66d76a575601e44d97f55e8f924ad6e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Logo
+    second: {fileID: 2100000, guid: b9d98bba2cd14354e81a156577d1cc7b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LustreBanheiroCasal
+    second: {fileID: 2100000, guid: 274a06240f2804a4daf68d995ac72556, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LustreBanheiroCasal.002
+    second: {fileID: 2100000, guid: f4a8fcff250ab8949858b521818f2c59, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LustreBanheiroCasal.003
+    second: {fileID: 2100000, guid: 5173edba4d9a1714d81fd248cd0c2881, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LustreBanheiroCasal.006
+    second: {fileID: 2100000, guid: 0497f166c46a67841af2656501c317ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LustreEspiral
+    second: {fileID: 2100000, guid: 72d147e31530f9947af396c9d243312a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LustreHall
+    second: {fileID: 2100000, guid: fb9de8c577e2259458303b01e7713248, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LustreQuartoCasal
+    second: {fileID: 2100000, guid: bc1754ca636682a49b74564f2a12cf01, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lustre_Cozinha
+    second: {fileID: 2100000, guid: 373a11791258b27429c436b60e3f5c24, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Luz Quente.001
+    second: {fileID: 2100000, guid: 23e21c379b8581749afbf7280ee74ea0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LuzAbajurQA
+    second: {fileID: 2100000, guid: de4ce5fc58924904b967378b8930e154, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LuzCamaAdolecente.001
+    second: {fileID: 2100000, guid: 57dd23e06790ef74187d3f0e8fae41c8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LuzEstanteLivros
+    second: {fileID: 2100000, guid: 2df7fe4421690c24591441b06b91a31a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LuzHall
+    second: {fileID: 2100000, guid: 013e08e22b09f424a845df44c224cd3e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LuzLuminaria
+    second: {fileID: 2100000, guid: 39d388ff30ed28f40b2f88ffdbad78d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LuzLustreBanheiroCasal
+    second: {fileID: 2100000, guid: ff83c6721a9c292449ed074edf2334ed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LuzLustreBanheiroCasal.002
+    second: {fileID: 2100000, guid: 94b89218771bb884ba42362f97aa999f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LuzLustreBanheiroCasal.003
+    second: {fileID: 2100000, guid: ee7ff3fd898cd634ab7e6fe34e3271a9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LuzLustreBanheiroCasal.006
+    second: {fileID: 2100000, guid: c77226d86f6ad994ca748c4feb295fd6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LuzLustreQuartoCasal
+    second: {fileID: 2100000, guid: dde5d43167bfb364bb653d7f0d999f2e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LuzLustreSalaTV
+    second: {fileID: 2100000, guid: a386f694485556e4f8288f89349f3e50, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LuzMesinhaEscritorio
+    second: {fileID: 2100000, guid: a91f0ed8810eaf749829ae55fa46381a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Luzinha
+    second: {fileID: 2100000, guid: d05289dd4bc66ff48aaa13e05e15ec26, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LuzinhasFiosQC
+    second: {fileID: 2100000, guid: 3df704b896d5a8b45b0b5f01bcda3f29, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MacanetaBideCrianca
+    second: {fileID: 2100000, guid: eb73cf09abf27d64ea0fc8606284d52e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Madeira
+    second: {fileID: 2100000, guid: 859c5b21874762a4e9743786f4ad88bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Madeira.002
+    second: {fileID: 2100000, guid: 41e005d13b4f57940976d284843f7e7f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MadeiraIlhaGourmet
+    second: {fileID: 2100000, guid: 80d57bee7b22dc94c878418415f121f9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Main
+    second: {fileID: 2100000, guid: a4797c8b9c7b9614f87f61d465ef8c63, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MaquinaLavar
+    second: {fileID: 2100000, guid: 5947262f2c03e774b8b75c8d9cfab5c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MaquinaLavar.001
+    second: {fileID: 2100000, guid: d33d8cc7cca870b48bb9b1e762160b50, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MarmoreBalcaoCozinha
+    second: {fileID: 2100000, guid: 094bbb24be5c04d41aed246929553c3f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MarmoreIlhaGourmet
+    second: {fileID: 2100000, guid: d5a1a8affa8b3cb43825d01e736e632d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MarmoreMesaCentro
+    second: {fileID: 2100000, guid: bf6eda985aeefbf4e99030a2281a4457, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MarmorePretoSala
+    second: {fileID: 2100000, guid: f817fcec95dfe0a488529c7af078b15f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Marrom
+    second: {fileID: 2100000, guid: e9c3229a6427cb841956008ddc8aeb0b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat.004
+    second: {fileID: 2100000, guid: b60e2eb0be4370a4894d9daf12dcfcea, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat.1
+    second: {fileID: 2100000, guid: be980cc7af0adb24386310147b9f54dd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat.2
+    second: {fileID: 2100000, guid: 4f0a8b0c35964ad4ab8cc701994c339b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat.3
+    second: {fileID: 2100000, guid: 2bc0314b72cb51347aa646899fb26881, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material
+    second: {fileID: 2100000, guid: 77a8f694a3ff8d14d9f391e6f3ea4b7a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material #12236173
+    second: {fileID: 2100000, guid: 43d73713584b20c4399814d370e97ccc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.001
+    second: {fileID: 2100000, guid: 3ab4d95386fd53b4bbd3b224c2e2082a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.002
+    second: {fileID: 2100000, guid: 55a5f36d2206e7142b8754bf49e18b88, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.003
+    second: {fileID: 2100000, guid: 8ed6769e960e4ab4a96c6565f019df8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.004
+    second: {fileID: 2100000, guid: 6f5dc3e480d624549bff4d8941aed125, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.005
+    second: {fileID: 2100000, guid: b60733d83b835e943b11a2958f8c9136, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.006
+    second: {fileID: 2100000, guid: 6817cf48e78715443bccffb6d406178d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.008
+    second: {fileID: 2100000, guid: 45bff864aa1d0ef40b6e087019f779f8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.009
+    second: {fileID: 2100000, guid: 44112b40fc95c0e4783423d7e06a1912, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.010
+    second: {fileID: 2100000, guid: f23707ba7eb12c746a6a983658c12281, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.011
+    second: {fileID: 2100000, guid: 29cbc6327e755594e8af4d74aec2e161, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.012
+    second: {fileID: 2100000, guid: 404a75fa7ac78cb41b46dce9961abf00, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.033
+    second: {fileID: 2100000, guid: c206640a0c1d9a34ea1d7cff93667e78, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material2
+    second: {fileID: 2100000, guid: a7c43e3e0d7ec874ca1cfe4c1b28546c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material3
+    second: {fileID: 2100000, guid: 2c5b24d120b25ec4cb131ac15cb3a380, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MaterialBancadaCozinha
+    second: {fileID: 2100000, guid: 513765037dd31e74ebe8dbddd9931bc4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MaterialBancadaCozinha.001
+    second: {fileID: 2100000, guid: 41e421cfcc90d2040ba6116f49877a1e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MaterialEstanteCrianca
+    second: {fileID: 2100000, guid: 73e623a95bcf2174ebc9de5539fe25e6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Ma\xE7anetaPortaSacada"
+    second: {fileID: 2100000, guid: 41e9ffe29dc55b246b834bf125bfffc5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Ma\xE7aneta_Fundos"
+    second: {fileID: 2100000, guid: 99d12a1b84fdef24d8dcf7253f986f0d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Meio
+    second: {fileID: 2100000, guid: 73a0564b5e9dd2447ba80734ca245e7f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MesaCozinha
+    second: {fileID: 2100000, guid: fc38f445d98c48042826463cfaf91ab8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MesaJantarMat
+    second: {fileID: 2100000, guid: 4ef16a64b0087524682cb090d6b15d71, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MesinhaCentroTV
+    second: {fileID: 2100000, guid: 3b5a4374c4ce88c4b8656f3206fb5aeb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MesinhaQC
+    second: {fileID: 2100000, guid: 1d4a1895ecd337242bc7a2ca995d20dd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Metal Rough
+    second: {fileID: 2100000, guid: 2be49fb4fced10046a13132e9d4a6229, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Metal1
+    second: {fileID: 2100000, guid: 72163bc1ae5ca1845886614dc894bf1a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MetalESC
+    second: {fileID: 2100000, guid: bee7cf41dbc6a524d862b652e33d9000, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MetalEstrutura
+    second: {fileID: 2100000, guid: 33c9bf6ef95659145864fb49b10ba53a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MolduraEspelho
+    second: {fileID: 2100000, guid: 2ea72f8f830634b439d8b7f770b60050, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MolduraEspelho.001
+    second: {fileID: 2100000, guid: 5b4243ec5bcd63b44a87b58edd856b8b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Nhua
+    second: {fileID: 2100000, guid: e9d498bf25795ea478c4bcaee14200f8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NoteAdolecente
+    second: {fileID: 2100000, guid: d10eb105a8d903045a3e5e42d5d72901, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Old_Varnished_Madrone_Burl_tchpdcec
+    second: {fileID: 2100000, guid: 351363e1b08ea414dbcb6649b22f4938, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Ourinho
+    second: {fileID: 2100000, guid: fefbdadc8baecd8468f3fa2bfb825446, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outline
+    second: {fileID: 2100000, guid: 56c70dbd6765c064a8e3729723622fd4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Painted_Gun_shrcaefc.001
+    second: {fileID: 2100000, guid: 549bad4acbd70bf41b354cd09139338b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParedesBanheiroCasal
+    second: {fileID: 2100000, guid: 9e109099225e07a4eb6c2c205a40350c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParteBaixoCamaQCasal
+    second: {fileID: 2100000, guid: ae29db1608d60f446a9fd13eb8ef0923, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParteBrancaMesaCanto.001
+    second: {fileID: 2100000, guid: 6e7b04aa31749bd419187c9978c096ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParteBrancaMesaCanto.002
+    second: {fileID: 2100000, guid: a1a948cc9d4312e4184a08260e050490, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParteDentroGuitarra
+    second: {fileID: 2100000, guid: 80524bae1a119e240b6b2c5d6e440c7f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParteEscuraMovelCozinha
+    second: {fileID: 2100000, guid: 6ff0cee3aaf98d14c80c2a46dedde182, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParteEscuraVasoCanto
+    second: {fileID: 2100000, guid: a840e3207e0036346bce51992a64ac4d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParteEstruturaLustreCoz
+    second: {fileID: 2100000, guid: 0a1a66cd7ce16144e8119ed24c965272, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParteGuardaGiz
+    second: {fileID: 2100000, guid: 49084f4cc78b4d54693ef7e9feeaf119, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParteMadeiraBruta.001
+    second: {fileID: 2100000, guid: 83cdb950f8306a147a3202286f922acf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParteMadeiraNormal.001
+    second: {fileID: 2100000, guid: 0d278275f7ce2d044ad46ea9190ec6ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParteMadeiraQuadroDesenho
+    second: {fileID: 2100000, guid: bbab415a04195ba439b99e1141c0b772, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PartePretaObjeto
+    second: {fileID: 2100000, guid: 3bf866dc646b4b24cb7dbf873bef81aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParteRosadaMovelCozinha1
+    second: {fileID: 2100000, guid: 325bd78a4cc21d449971d83b6e777af5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParteTrasCama
+    second: {fileID: 2100000, guid: ebf321f899926984daf6e93ce0fb374d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParteVinilSpeaker
+    second: {fileID: 2100000, guid: f533afa2dc7610e438eb6866ef41723d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PartesCromadasQCasal
+    second: {fileID: 2100000, guid: a51244fa915290b46a577e795385b46c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pauzinhos
+    second: {fileID: 2100000, guid: 89394855a682dd640a3ce4f9398be0d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pedras
+    second: {fileID: 2100000, guid: 23cbe458ec32ea54783acabd8936f4f1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pegador
+    second: {fileID: 2100000, guid: 2a7c93d836a9b2845a71d2ea2e1f0eb9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pegador.001
+    second: {fileID: 2100000, guid: cf5a06a6a96db0546a409103eea2203c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PegadorPortaHall
+    second: {fileID: 2100000, guid: 9832d5c779c524e4a8d975e02f82a62c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pencil
+    second: {fileID: 2100000, guid: 98647a8b0b69d8143bdf299d0f8d60bd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PeoesDark
+    second: {fileID: 2100000, guid: 9435d5eac4c4e744d81e1dfc79595cb1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PeoesLight
+    second: {fileID: 2100000, guid: dc6e3856b726c834889999a0b0a0d915, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PesCadeiraArchibald
+    second: {fileID: 2100000, guid: 86fb4af27cb541d42b765417ce6e91c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PesCadeiraArchibald.001
+    second: {fileID: 2100000, guid: 97fce0b6376a1224bb2f829bf9c86027, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PesEstanteQC
+    second: {fileID: 2100000, guid: 3e1305b56b5e24b48af6cd93d8d39a47, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PesMesaBuffet
+    second: {fileID: 2100000, guid: 2a42e06e82971f74db6a473058896a23, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PesPolQCasal
+    second: {fileID: 2100000, guid: dd464eb738e781844bc42f723dbd89f5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PesSofa
+    second: {fileID: 2100000, guid: 6a1bba2e23a6b0248acfd412f0302045, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PesSofa.001
+    second: {fileID: 2100000, guid: 31a403583f4ac17478cdc48c7d173424, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PesXadez
+    second: {fileID: 2100000, guid: 28bb3bd31e5adfe4ebe8451e24d26097, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PiaJantar
+    second: {fileID: 2100000, guid: 79b136f3f7d3f2e48949bf653a0e3e15, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PinturaQA1
+    second: {fileID: 2100000, guid: 43c13331eee1b0046b1f58e226ebd064, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PinturaQA1.001
+    second: {fileID: 2100000, guid: e9affed26b30a3e4e82cbb56067406ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PinturaQuadroESC
+    second: {fileID: 2100000, guid: 466091794a793bf4e888d6bb88f9e22b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PinturaQuadroQC
+    second: {fileID: 2100000, guid: c3c46bfd60c981e47800418eab122ae0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PinturaQuadroQC.001
+    second: {fileID: 2100000, guid: 12cb9154e27a4b74db4865bfb89a2d10, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PinturaQuadroQC.002
+    second: {fileID: 2100000, guid: 698f42d0b9336ec4e975661a78c20f67, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PisoAreaCozinha
+    second: {fileID: 2100000, guid: 0353bf7a2aa48c94cb4930f1367f5af1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PisoBanheiroCasal
+    second: {fileID: 2100000, guid: a80d4d36d013d8843adf16750223f3c1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PisoMadeira
+    second: {fileID: 2100000, guid: be831e8e3b86ad44998cbb1ba651d219, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PisoMarmoreBrancoSala
+    second: {fileID: 2100000, guid: 95560eb512913524cbdf89b07a2ebe50, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PlasticoESC
+    second: {fileID: 2100000, guid: 4eda27cdf7134d642927b677fc6f3911, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PoltronaQCasal
+    second: {fileID: 2100000, guid: e24945137f725cd499d4c26fef38fc50, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Porcelana
+    second: {fileID: 2100000, guid: d538fd21d482b13498c9f7acd265111b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PortaLavarf
+    second: {fileID: 2100000, guid: 06757cc7bc993044084ec5937d783f30, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PortaLavarf.001
+    second: {fileID: 2100000, guid: 306763658340cf448801186529259b56, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Porta_Fundos
+    second: {fileID: 2100000, guid: 6f8a3404079594546a62617b481806ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Prata.001
+    second: {fileID: 2100000, guid: 7c41e1a97a94d8b4482f4ab36b4e913b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PrateleiraDispensa
+    second: {fileID: 2100000, guid: d5b62ed3c69e4af43bdc3203959efcbd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PratosMat
+    second: {fileID: 2100000, guid: 18904577635740844bd19b84a1cc6025, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Preto
+    second: {fileID: 2100000, guid: dbabf41fd56a38148a503d078d386742, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Quadro
+    second: {fileID: 2100000, guid: 6b3f246c75c2bd445a075ca3cef72e8a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Quadro1
+    second: {fileID: 2100000, guid: 225b886ef3662aa448419296e5358b0a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Quadro1.001
+    second: {fileID: 2100000, guid: 83b36d73d34b55041836bfb32f06f834, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Quadro2
+    second: {fileID: 2100000, guid: 43d1da022e99e474c9002442dcc33da1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Quadro2.001
+    second: {fileID: 2100000, guid: ed7ec03967a1f4946870eba3febadaf3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: QuadroTV
+    second: {fileID: 2100000, guid: 39803950ead4f934bbaa0efb3a0c38e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: QuadroTV2
+    second: {fileID: 2100000, guid: f1777696f62f3af4abc5d68a4db775de, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Radinho
+    second: {fileID: 2100000, guid: 7e2a019d9ed5e6745a4784be8d91bf2f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RestoForninho
+    second: {fileID: 2100000, guid: 2eaefe48ee34fe440b5ee902d9ab81f9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rodelas
+    second: {fileID: 2100000, guid: 81b7dd9410f349341a5be91254afb6f3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rodelas.001
+    second: {fileID: 2100000, guid: 0e149ad385c07e64eb746677eb673ab6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RodinhasCadeiraEsc.003
+    second: {fileID: 2100000, guid: 6fc1cefd61918e0438d6f05f56094e29, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rosa
+    second: {fileID: 2100000, guid: 28747b861e845e0429b627cdff247fa0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rosa1
+    second: {fileID: 2100000, guid: 6c9d3757846fc8743b7d93a55addcb01, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SInk
+    second: {fileID: 2100000, guid: eac1506dd40588240b55937407e912b5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SInk.003
+    second: {fileID: 2100000, guid: 93308d6bf0fca2a41b17a7b4e23d050f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SInk.006
+    second: {fileID: 2100000, guid: 58bc6964f20647c4eb58cd48c5466918, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Screen
+    second: {fileID: 2100000, guid: 0b5991bd92572494e858b26088693fd1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Second
+    second: {fileID: 2100000, guid: 69992dcf8af0b0948840fd2d1b525ae0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SeguradorEItensBox
+    second: {fileID: 2100000, guid: 357d1e0d4c743e14d9e44a8b5c561eaf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SeguradorEItensBox.001
+    second: {fileID: 2100000, guid: 8e5d1a406a7c21246bb2bde9e9bd3c3a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Silver - High Reflection
+    second: {fileID: 2100000, guid: b2acca011bb36b846a353037ecda4bcd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Skechbook
+    second: {fileID: 2100000, guid: c5f0c3c6e45d49b4fba9fa17843c5a99, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SofaTV
+    second: {fileID: 2100000, guid: d993503c16e0f7641a0fe428ec339a02, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Sons
+    second: {fileID: 2100000, guid: 225332bf14d0f0b4ca19f0e3356e2c01, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Steel
+    second: {fileID: 2100000, guid: 6be41c9e029165242affd6f9c0d781ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Steel.003
+    second: {fileID: 2100000, guid: aebfceab20a45674aa5cd54098839419, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Steel.006
+    second: {fileID: 2100000, guid: 067efdda396a0a64493230e3fba49b0f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SuporteBaseBarco
+    second: {fileID: 2100000, guid: 65254696d9a28a24eb8717bbcd74e3fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SuporteBolasDecoracao
+    second: {fileID: 2100000, guid: c8a504e3ac7a362469a091e35f2d6326, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SuporteLivros
+    second: {fileID: 2100000, guid: 20b970840e3d5d440a06c1900dba48ed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SuporteLuzArmarioQCasal
+    second: {fileID: 2100000, guid: 52745902116e63142bda187e72deb993, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TV02
+    second: {fileID: 2100000, guid: 53c38b92ecbf48d4998614ed73c9ffb2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TV04
+    second: {fileID: 2100000, guid: 8fb3d2b40b6909e4390313c3ac699e9c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TabuaCarneMadeira
+    second: {fileID: 2100000, guid: 770e0561a8d053c4cb97164e3f629205, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TabuleiroXadrez
+    second: {fileID: 2100000, guid: 93fef48d5d013b743accd1fc6a3102ba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TampaCaixaMedia.001
+    second: {fileID: 2100000, guid: 676968b45c66e734f8b06caf3fdb06df, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TampaVirdro
+    second: {fileID: 2100000, guid: b2331a16166b03742b1e1adc67efa2e9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TapeteQAdolecente
+    second: {fileID: 2100000, guid: 65faf79e776044849a5786e4e1b39f86, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TapeteQAdolecente.001
+    second: {fileID: 2100000, guid: bb6ddb67171826e49b36e668386a28ec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TapeteQCrianca
+    second: {fileID: 2100000, guid: 3c0ddbae479b57a4b9bf7a67d493d0fa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TapeteSala
+    second: {fileID: 2100000, guid: ee863763f2779a34caa076e74f37f8a9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TapeteTV
+    second: {fileID: 2100000, guid: fa9ac06761697cd409dfc976691faf56, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TelaTVQC
+    second: {fileID: 2100000, guid: 85a1d12b44763984aa61a2d89917c37d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Terra
+    second: {fileID: 2100000, guid: 3c2684712e6df5c43aab58edf86c1fb9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TerraVasoCanto
+    second: {fileID: 2100000, guid: 8cdedab18d6dd28459cf342573a18f23, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TetoPadrao
+    second: {fileID: 2100000, guid: b44ac80652d1dd74595ab974cd9efee2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Text
+    second: {fileID: 2100000, guid: 42436a015fd7243428dbdde85d44e6aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Toalha Pendurada Branca
+    second: {fileID: 2100000, guid: 2514c162c96459a40a2915a1e3546b7c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Toalhas
+    second: {fileID: 2100000, guid: b13fdcafad9762b43ae169e60a3ff201, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Toilet
+    second: {fileID: 2100000, guid: cb502816278052241973257a8f69db2a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Toilet.003
+    second: {fileID: 2100000, guid: 1ea2a95458198fe46b63976fb9211293, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Toilet.006
+    second: {fileID: 2100000, guid: a3eb5970c2a7a534c965b7fba4d691af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TopLine
+    second: {fileID: 2100000, guid: 3356a59472adadb40ade2e6f95a9120e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TorneiraPia
+    second: {fileID: 2100000, guid: 43a2ab1445963e74e8fa0b5673ca1d4d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TorneiraPia.001
+    second: {fileID: 2100000, guid: c4a5ec8f3ad8ef240b8953859b3a934e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "TravesseirosCrian\xE7a"
+    second: {fileID: 2100000, guid: 55a4b6ea07e3eaf4c9fcb6e157ece670, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TravesseirosQCasal
+    second: {fileID: 2100000, guid: 2240aa97b5f16e447a3c108223bc7f0c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tv05
+    second: {fileID: 2100000, guid: 8915ce4feb710c8468becc50af629a9f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: VasinhoMarromTV
+    second: {fileID: 2100000, guid: 946377b87e94f394fa87e36b5046da4f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: VasinhosQuartoCasalMat
+    second: {fileID: 2100000, guid: 3c48322fd68117b4d95a7bbb837e9f39, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: VasoCantaJantar
+    second: {fileID: 2100000, guid: 3d00b4814db6a0b4a8c9c0107f2fd694, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: VasoListraBranca
+    second: {fileID: 2100000, guid: debcb24c5bfb45f41ac4e60c7b8465a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: VasoMesaCentro
+    second: {fileID: 2100000, guid: 678590ca5cd9349479f44bf229d81161, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: VasoPllantaSalaEstar
+    second: {fileID: 2100000, guid: 1f7e486e27f5b2544a84db007e6ca7cc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: VasoSalaJantar
+    second: {fileID: 2100000, guid: e05179b34a6ebca48bea4c6843cc4721, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Verde
+    second: {fileID: 2100000, guid: c903ee9cc9457e54398647b5d64109c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Vermelho
+    second: {fileID: 2100000, guid: fdb5ed2aa86f7ac44bff17df6e1317cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: VidroBoxBanheiro
+    second: {fileID: 2100000, guid: bf2bc08926cc26f468a26c0a8e109b88, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: VidroBoxBanheiro.001
+    second: {fileID: 2100000, guid: de4c80f5dccac464283a31f6cd654a29, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: VidroForno
+    second: {fileID: 2100000, guid: 6eb6cadc6c0006441994b8d9f58ad03a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: VidroForno.001
+    second: {fileID: 2100000, guid: 24cec361cf5bf9f49933b7afcb8cae18, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: VidroSacada
+    second: {fileID: 2100000, guid: 519489f5ba224814d9df8bb62ab9ccda, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Vogue1
+    second: {fileID: 2100000, guid: 28151469e57d9774e93d278ff45f50c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Vogue2
+    second: {fileID: 2100000, guid: d523a49a6bc172948aab9c7b7dbecc90, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Vogue3
+    second: {fileID: 2100000, guid: 0a5df1d488269584c93585d2cba749dc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Vogue4
+    second: {fileID: 2100000, guid: 6152f88e018b35841bcccc79149df41b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wicker
+    second: {fileID: 2100000, guid: c4abda38c059d784bba9c9dca19238e4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wire
+    second: {fileID: 2100000, guid: f1c30ee59447499418a79169151519d7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ceramic.001
+    second: {fileID: 2100000, guid: 0842ef5bbb5b57d4b915ba719ff385e5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: chair_1_low1
+    second: {fileID: 2100000, guid: 1d61eb0039747cb40b8fa32c4d5c8016, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: chair_2_low1
+    second: {fileID: 2100000, guid: 86f3f19a73c81c648b0e95a0860bc7b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: couchQA
+    second: {fileID: 2100000, guid: e939532dc69d41f47bfb0b5f14641e8d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert1
+    second: {fileID: 2100000, guid: ce2aa10b69d29ad4fbccb192fd56b502, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert1.003
+    second: {fileID: 2100000, guid: 2d292e074c34a3b459776209b8ee7a2a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert1.004
+    second: {fileID: 2100000, guid: 7eee5855fe5a64246a78748f245d807b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert1.005
+    second: {fileID: 2100000, guid: 67fb735f678a6c047ad555ede92f777b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert1.007
+    second: {fileID: 2100000, guid: 09da0579f353b344ba6ec5a44ac09c21, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert12
+    second: {fileID: 2100000, guid: 9b0357998960f1e45994306d7be4f207, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert12.001
+    second: {fileID: 2100000, guid: 29cb2ed07ac58b94c94afe765254c41a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert15SG
+    second: {fileID: 2100000, guid: 77318e795519f3447a5ff3d54962affd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert16SG
+    second: {fileID: 2100000, guid: dc1fc0d739f67b54ab59329d4956567c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert18
+    second: {fileID: 2100000, guid: 283f267cddf3ced4cb94ae1e8694fe51, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert30.003
+    second: {fileID: 2100000, guid: 0838bcbcd1bc137448128812c0ae6d3f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert39
+    second: {fileID: 2100000, guid: cf41ac30ba6abf940a6b0f300a534868, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert4
+    second: {fileID: 2100000, guid: a47dd931c5449b3409ace3a0a94d4648, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert40
+    second: {fileID: 2100000, guid: c3807f98f9b62734e9a4f12e40a8c813, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert5.005
+    second: {fileID: 2100000, guid: 45e592789975ab146811be15105839e8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert8
+    second: {fileID: 2100000, guid: 471ccb65e56a5d046a82f49680845a8c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert8.001
+    second: {fileID: 2100000, guid: 80fb3f5696426574f8942fb249b07755, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert9
+    second: {fileID: 2100000, guid: 9ea019228ef5c2f4593bb93213415814, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert9.001
+    second: {fileID: 2100000, guid: 804c4043698fbd84881b341efc4852af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: m_shower
+    second: {fileID: 2100000, guid: 98606a2f0d8241043aa59d68188a7b33, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: m_shower.001
+    second: {fileID: 2100000, guid: 7c4b9cd0f295f924d907161a7aa6c1a7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pARTEfORAbOTAO
+    second: {fileID: 2100000, guid: fbe1cc42cbb20a745acdf316cfb92575, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pARTEfORAbOTAO.001
+    second: {fileID: 2100000, guid: 006b8ba64e99b814c9fdfde04ad018a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pages
+    second: {fileID: 2100000, guid: ba6e426bb0bd662469ce73beb6ff77f8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: stand_low2
+    second: {fileID: 2100000, guid: a4b6a889229533c46a767aad9b3da699, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tv06
+    second: {fileID: 2100000, guid: 69b6f258248877e4ea345a563411311e, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 1
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 1
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 9
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
