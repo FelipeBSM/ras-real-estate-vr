@@ -4,6 +4,7 @@ A real-scale **virtual reality apartment experience** developed in **Unity** for
 
 The project was designed as an immersive architectural visualization tool, allowing users to explore the apartment in real scale through standalone VR, real-time rendering, optimized 3D environments, spatial media, and custom teleport locomotion.
 
+Project video: https://www.youtube.com/watch?v=a6pNuK-HxX4
 ---
 
 ## Overview
